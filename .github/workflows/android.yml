@@ -22,7 +22,6 @@ jobs:
         run: yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses || true
 
       - name: Generate Gradle Wrapper and Build APK
-        working-directory: TimestampRecorderAndroid
         run: |
           gradle wrapper
           ./gradlew assembleDebug --stacktrace
@@ -31,4 +30,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: app-debug
-          path: TimestampRecorderAndroid/app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/debug/app-debug.apk
