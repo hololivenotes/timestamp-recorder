@@ -54,4 +54,4 @@ Python版をAPKへ直接変換したものではなく、Android用に画面と�
 Application ID：jp.example.timestamprecorder
 最低対応：Android 8.0（API 26）
 Target SDK：35
-バージョン：0.1.0（試作）
+バージョン：0.1.0
